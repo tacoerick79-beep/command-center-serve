@@ -1,27 +1,21 @@
 <div class="card-top">
   <div class="card-title">
     <div class="icon-box server-icon">◈</div>
-
     <span> SERVICIOS </span>
   </div>
-
   <button class="refresh-button">↻</button>
 </div>
-
 <div class="service-list">
   <div class="service-row" *ngFor="let service of services">
     <div class="service-name">
       <span class="service-dot" [class.offline]="!service.online"> </span>
-
       <span>
         {{ service.name }}
       </span>
     </div>
-
     <strong [class.offline-text]="!service.online">
       {{ service.online ? 'ONLINE' : 'OFFLINE' }}
     </strong>
   </div>
 </div>
-
 <div class="tasks-empty" *ngIf="!services.length">No hay servicios configurados.</div>

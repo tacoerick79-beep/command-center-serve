@@ -9,11 +9,8 @@
     BlinkMacSystemFont,
     'Segoe UI',
     sans-serif;
-
   color: #f1f4f7;
-
   background: #080b10;
-
   font-synthesis: none;
 }
 
@@ -23,15 +20,12 @@
 
 html {
   min-height: 100%;
-
   background: #080b10;
 }
 
 body {
   margin: 0;
-
   min-width: 320px;
-
   min-height: 100vh;
 
   background: #080b10;

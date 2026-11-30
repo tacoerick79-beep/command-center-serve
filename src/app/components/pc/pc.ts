@@ -7,9 +7,23 @@ import { SystemInfo } from '../../model/SystemInfo.model';
   styleUrl: './pc.css',
 })
 export class Pc implements OnInit {
-  ngOnInit(): void {}
+  ngOnInit(): void {
+    this.uptime(52);
+  }
   apiOnline = false;
-  system: SystemInfo | null = null;
+  system: SystemInfo = {
+    hostname: 'Erick-pc',
+    platform: 'Ubuntu',
+    uptime: 12,
+    cpu: 5,
+    ram: 16,
+    ramUsedGb: 8,
+    ramTotalGb: 15,
+    disk: 256,
+    cores: 8,
+    node: 'api',
+    timestamp: '22/11/2026',
+  };
 
   uptime(seconds: number | undefined): string {
     if (seconds == null) {

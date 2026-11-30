@@ -1,21 +1,13 @@
 <div class="card-top">
   <div class="card-title">
     <div class="icon-box">✓</div>
-
     <span> TAREAS </span>
   </div>
-
-  <div class="task-counter">
-    <strong> </strong>
-
-    /
-    {{ taks.length }}
-  </div>
+  <div class="task-counter"><strong> </strong>/{{ taks.length }}</div>
 </div>
 
 <div class="task-input">
   <input [(ngModel)]="newTask" (keyup.enter)="addTask()" placeholder="Añadir una tarea..." />
-
   <button (click)="addTask()">+</button>
 </div>
 
@@ -24,12 +16,9 @@
     <button class="task-check" [class.checked]="task.done" (click)="checked(task.id)">
       <span *ngIf="task.done"> ✓ </span>
     </button>
-
     <span class="task-name" [class.completed]="task.done">
       {{ task.title }}
-
     </span>
-
     <button class="task-delete" (click)="delete(task.id)">×</button>
   </div>
 </div>
