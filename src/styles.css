@@ -237,65 +237,11 @@ h1 {
   position: relative;
 
   overflow: hidden;
-
-  padding: 19px;
-
-  border-radius: 24px;
-
-  border: 1px solid rgba(39, 51, 60, 0.07);
-
-  box-shadow:
-    0 12px 30px rgba(50, 65, 75, 0.07),
-    0 2px 6px rgba(50, 65, 75, 0.035);
-
-  transition:
-    transform 0.22s ease,
-    box-shadow 0.22s ease;
-
-  color: #29353d;
-}
-
-.bento-card:hover {
-  transform: translateY(-2px);
-
-  box-shadow:
-    0 18px 38px rgba(50, 65, 75, 0.1),
-    0 3px 8px rgba(50, 65, 75, 0.04);
-}
-
-/* decorative glow */
-
-.bento-card::after {
-  content: '';
-
-  position: absolute;
-
-  width: 150px;
-  height: 150px;
-
-  right: -65px;
-  top: -75px;
-
-  border-radius: 50%;
-
-  background: rgba(255, 255, 255, 0.38);
-
-  pointer-events: none;
-}
-
-/* =========================================================
-   CARD COLORS
-========================================================= */
-
-.calendar-card {
-  grid-column: span 1;
-
   background: #fffdf8;
   border: 2px solid #222;
   border-radius: 0.5rem;
   padding: 1.5rem;
-  max-width: 15rem;
-  width: 90%;
+
   display: flex;
   flex-direction: column;
   gap: 1rem;
@@ -307,40 +253,57 @@ h1 {
     box-shadow 0.3s ease;
 }
 
+.bento-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 6px 6px 0 #000;
+}
+
+/* decorative glow */
+
+.bento-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    rgba(0, 0, 0, 0.05) 0px,
+    rgba(0, 0, 0, 0.05) 1px,
+    transparent 2px
+  );
+  pointer-events: none;
+  opacity: 0.25;
+}
+
+/* =========================================================
+   CARD COLORS
+========================================================= */
+
+.calendar-card {
+  grid-column: span 1;
+}
+
 .weather-card {
   grid-column: span 1;
-
-  background: linear-gradient(145deg, #fff4ce, #ffedbb);
 }
 
 .tasks-card {
   grid-column: span 2;
-
-  background: linear-gradient(145deg, #e4f6e9, #d8efdf);
 }
 
 .pc-card {
   grid-column: span 2;
-
-  background: linear-gradient(145deg, #ffffff, #f4f7f8);
 }
 
 .services-card {
   grid-column: span 2;
-
-  background: linear-gradient(145deg, #e9f7ed, #def1e5);
 }
 
 .music-card {
   grid-column: span 1;
-
-  background: linear-gradient(145deg, #eee8ff, #e6defb);
 }
 
 .notes-card {
   grid-column: span 1;
-
-  background: linear-gradient(145deg, #ffe6dd, #ffddd1);
 }
 
 /* =========================================================
