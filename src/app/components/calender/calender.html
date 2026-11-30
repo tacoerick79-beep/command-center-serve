@@ -1,0 +1,33 @@
+<div class="card-top">
+  <div class="card-title">
+    <div class="icon-box">◷</div>
+
+    <span> CALENDARIO </span>
+  </div>
+
+  <span class="tiny-label"> HOY </span>
+</div>
+
+<div class="calendar-content">
+  <div class="calendar-number">
+    {{ now | date: 'dd' }}
+  </div>
+
+  <div class="calendar-info">
+    <strong>
+      {{ now | date: 'MMMM' : '' : 'es-EC' }}
+    </strong>
+
+    <span>
+      {{ now | date: 'yyyy' }}
+    </span>
+  </div>
+</div>
+
+<div class="calendar-footer">
+  <div class="calendar-line"></div>
+
+  <span>
+    {{ now | date: 'EEEE' : '' : 'es-EC' }}
+  </span>
+</div>

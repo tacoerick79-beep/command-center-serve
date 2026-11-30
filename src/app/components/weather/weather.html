@@ -1,0 +1,48 @@
+<div class="card-top">
+  <div class="card-title">
+    <div class="icon-box weather-icon">☁</div>
+
+    <span> CLIMA </span>
+  </div>
+
+  <span class="tiny-label"> LOCAL </span>
+</div>
+
+<ng-container *ngIf="weather; else weatherLoading">
+  <div class="weather-main">
+    <div class="weather-temperature">{{ weather.temperature | number: '1.0-0' }}°</div>
+
+    <div class="weather-description">
+      <strong>
+        {{ weatherLabel(weather.code) }}
+      </strong>
+
+      <span>
+        Humedad
+        {{ weather.humidity }}%
+      </span>
+    </div>
+  </div>
+
+  <div class="weather-bottom">
+    <span>
+      ↑
+      {{ weather.max | number: '1.0-0' }}°
+    </span>
+
+    <span>
+      ↓
+      {{ weather.min | number: '1.0-0' }}°
+    </span>
+
+    <span>
+      💨
+      {{ weather.wind | number: '1.0-0' }}
+      km/h
+    </span>
+  </div>
+</ng-container>
+
+<ng-template #weatherLoading>
+  <div class="loading">Cargando clima...</div>
+</ng-template>

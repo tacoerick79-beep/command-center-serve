@@ -1,0 +1,84 @@
+<main class="command-center">
+  <!-- ============================================ -->
+  <!-- TOP BAR -->
+  <!-- ============================================ -->
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-icon">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <div>
+        <div class="brand-label">COMMAND CENTER</div>
+        <h1>Mi escritorio</h1>
+      </div>
+    </div>
+    <div class="top-right">
+      <div class="connection">
+        <span class="connection-dot" [class.offline]="true"> </span>
+        <span> </span>
+      </div>
+      <div class="clock">
+        <strong>
+          {{ now | date: 'HH:mm' }}
+        </strong>
+        <span>
+          {{ now | date: 'EEEE, d MMMM' : '' : 'es-EC' }}
+        </span>
+      </div>
+    </div>
+  </header>
+  <section class="bento-grid">
+    <article class="bento-card calendar-card">
+      <app-calender></app-calender>
+    </article>
+    <!-- ======================================== -->
+    <!-- WEATHER -->
+    <!-- ======================================== -->
+    <article class="bento-card weather-card">
+      <app-weather></app-weather>
+    </article>
+    <!-- ======================================== -->
+    <!-- TASKS -->
+    <!-- ======================================== -->
+    <article class="bento-card tasks-card">
+      <app-task></app-task>
+    </article>
+    <!-- ======================================== -->
+    <!-- PC MONITOR -->
+    <!-- ======================================== -->
+    <article class="bento-card pc-card">
+      <app-pc></app-pc>
+    </article>
+    <!-- ======================================== -->
+    <!-- SERVICES -->
+    <!-- ======================================== -->
+    <article class="bento-card services-card">
+      <app-services></app-services>
+    </article>
+    <!-- ======================================== -->
+    <!-- MUSIC -->
+    <!-- ======================================== -->
+    <article class="bento-card music-card">
+      <app-music></app-music>
+    </article>
+    <!-- ======================================== -->
+    <!-- NOTES -->
+    <!-- ======================================== -->
+    <article class="bento-card notes-card">
+      <app-notes></app-notes>
+    </article>
+  </section>
+  <!-- ============================================ -->
+  <!-- FOOTER -->
+  <!-- ============================================ -->
+  <footer>
+    <span> COMMAND CENTER </span>
+    <span> Angular · Node.js </span>
+    <span>
+      {{ lastUpdate || '--:--' }}
+    </span>
+  </footer>
+</main>
